@@ -18,7 +18,7 @@ services:  # lista de serviços: cada um vira um container
     volumes:  # espaços de disco ligados ao container
       - ./backend:/app  # bind mount: a pasta backend do seu computador aparece em /app; você edita no VS Code e o container vê na hora
     ports:  # liga uma porta do seu computador a uma porta do container
-      - "8000:8000"  # fora:dentro. http://localhost:8000 chega na API (se a 8000 estiver ocupada, troque só a da esquerda)
+      - "8001:8000"  # fora:dentro. http://localhost:8000 chega na API (se a 8000 estiver ocupada, troque só a da esquerda)
       - "8080:8000"  # ATIVIDADE parte 2: a mesma API também responde em http://localhost:8080 (só o lado de fora muda; dentro continua 8000, a porta do runserver)
     depends_on:  # ordem de inicialização
       db:  # o web depende do serviço db
